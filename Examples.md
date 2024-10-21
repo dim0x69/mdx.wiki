@@ -1,0 +1,15 @@
+# LDAP
+
+* [ldapsearch](https://docs.ldap.com/ldap-sdk/docs/tool-usages/ldapsearch.html) documentation
+
+## [ldap-spn](): Find Account by SPN
+
+`SPN = serviceclass "/" hostname [":"port] ["/" servicename]`
+
+* arg1: [service class](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-kile/04033bd5-913c-4c78-a398-b549b09e65d9)
+  * [Here](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2003/cc772815(v=ws.10)#service-principal-names) is a list of recognized service classes
+* arg2: hostname
+
+```bash
+ldapsearch -D dimi@dc.local -W -H ldap://dc.local:3268 "(servicePrincipalName={{.arg1}}/{{.arg2}})"
+```
