@@ -17,6 +17,8 @@ ldapsearch -D dimi@dc.local -W -H ldap://dc.local:3268 "(servicePrincipalName={{
 
 ## [get-image](): Pull image from registry
 
+The following block configures mdx so that it stops execution of code blocks, when one fails.
+
 ```mdx
 config:
     on-error: fail
@@ -28,6 +30,8 @@ docker pull alpine
 ```
 
 ## [run](get-image): Run command in a new container
+
+This command defines da dependency: `[run](get-image)`. `get-image` (see above). `mdx run` will first run get-image and then the code block below.
 
 Create and run a new container from **an image**
 
