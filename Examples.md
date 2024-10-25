@@ -25,6 +25,8 @@ config:
 ```
 Download docker image from [hub.docker.com](https://hub.docker.com/_/alpine).
 
+Run the following code block using `mdx get-image`.
+
 ```sh
 docker pull alpine
 ```
