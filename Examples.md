@@ -13,3 +13,28 @@
 ```bash
 ldapsearch -D dimi@dc.local -W -H ldap://dc.local:3268 "(servicePrincipalName={{.arg1}}/{{.arg2}})"
 ```
+# Docker
+
+## [get-image]()
+
+```mdx
+config:
+    on-error: fail
+```
+Download docker image from [hub.docker.com](https://hub.docker.com/_/alpine).
+
+```sh
+docker pull alpine
+```
+
+## [run](get-image)
+
+Create and run a new container from **an image**
+
+* `-ti`: `--tty`, `--interactive`
+
+Note: `-ti` does not work with mdx, because we have no tty.
+
+```sh
+docker container run alpine sh -c "echo \"hello world!\""
+```
