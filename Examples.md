@@ -15,7 +15,7 @@ ldapsearch -D dimi@dc.local -W -H ldap://dc.local:3268 "(servicePrincipalName={{
 ```
 # Docker
 
-## [get-image]()
+## [get-image](): Pull image from registry
 
 ```mdx
 config:
@@ -27,7 +27,7 @@ Download docker image from [hub.docker.com](https://hub.docker.com/_/alpine).
 docker pull alpine
 ```
 
-## [run](get-image)
+## [run](get-image): Run command in a new container
 
 Create and run a new container from **an image**
 
