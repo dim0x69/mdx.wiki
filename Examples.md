@@ -44,3 +44,13 @@ Note: `-ti` does not work with mdx, because we have no tty.
 ```sh
 docker container run alpine sh -c "echo \"hello world!\""
 ```
+
+
+# Python
+
+## [venv-shebang](): Shebang support
+```
+#!/home/dimi/.venv/bin/python
+import sys
+print(sys.executable)
+```
