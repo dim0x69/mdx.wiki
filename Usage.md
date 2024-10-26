@@ -1,5 +1,3 @@
-## Usage
-
 ### Listing Commands
 To list all available commands:
 ```sh
