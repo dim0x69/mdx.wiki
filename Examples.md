@@ -47,10 +47,12 @@ docker container run alpine sh -c "echo \"hello world!\""
 
 
 # Python
-
 ## [venv-shebang](): Shebang support
+
 ```
-#!/home/dimi/.venv/bin/python
+#!/home/dim0x69/.venv/bin/python
 import sys
 print(sys.executable)
 ```
+
+`mdx venv-shebang` will print out `/home/dim0x69/.venv/bin/python`
